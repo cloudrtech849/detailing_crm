@@ -95,3 +95,4 @@ def check_vehicle_24h(vehicle_number):
         'next_allowed_at': dj_timezone.localtime(next_allowed).strftime('%d-%m-%Y %I:%M %p'),
         'remaining_text':  f'{hours}h {rem // 60}m',
     }
+    
